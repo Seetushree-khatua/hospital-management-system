@@ -1,0 +1,33 @@
+
+.login-page {
+  background-image: url('/image.png'); 
+  background-size: cover;              
+  background-position: center;
+  background-repeat: no-repeat;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.login-overlay {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: none;
+  backdrop-filter: none;
+}
+
+/* Card styling */
+.login-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 2rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9); 
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+}
+
+
